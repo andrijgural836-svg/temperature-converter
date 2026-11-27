@@ -16,19 +16,16 @@
    ```bash
    git clone https://github.com/ваш-логін/temperature-converter.git
    ```
-
 2. Перейдіть у папку проєкту:
 
    ```bash
    cd temperature-converter
    ```
-
 3. Запустіть програму:
 
    ```bash
    python main.py
    ```
-
 ## Приклад використання
 
 ```python
@@ -40,6 +37,20 @@ print(fahrenheit)  # 77.0
 
 > Формула: `F = C * 9 / 5 + 32`
 
+## Таблиця функцій
+
+| Функція | Опис | Приклад виклику |
+|:--------|:-----|:---------------:|
+| `celsius_to_fahrenheit` | Перетворює °C у °F | `celsius_to_fahrenheit(25)` |
+| `fahrenheit_to_celsius` | Перетворює °F у °C | `fahrenheit_to_celsius(77)` |
+| `celsius_to_kelvin` | Перетворює °C у K | `celsius_to_kelvin(0)` |
+| `kelvin_to_celsius` | Перетворює K у °C | `kelvin_to_celsius(273.15)` |
+| `main` | Запускає меню програми | `main()` |
+
+## Документація
+
+Детальний опис усіх функцій дивіться у файлі [DOCUMENTATION.md](DOCUMENTATION.md).
+
 ## Автор
 
-**Андрій Гураль**, [GitHub](https://github.com/andrijgural836-svg)
+**Ваше Ім'я**, [GitHub](https://github.com/ваш-логін)
